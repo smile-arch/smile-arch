@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Smile 👋
 
-<!--
-**smile-arch/smile-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Student & Developer** — passionate about programming, exploring new technologies, and building practical projects.
 
-Here are some ideas to get you started:
+## 🌱 About Me
+- 💻 Currently learning software development and computer science fundamentals
+- 🛠️ Building personal projects and documenting what I learn along the way
+- 🤝 Open to collaborating on interesting open-source and learning projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Repositories
+- [`personal-projects`](https://github.com/smile-arch/personal-projects) — A collection of my personal coding projects, experiments, and small tools.
+
+## 📫 Get in Touch
+Feel free to explore my repositories or open an issue to say hello!
